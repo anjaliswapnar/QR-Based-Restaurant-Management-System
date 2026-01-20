@@ -1,7 +1,6 @@
-<!--![Banner](https://github.com/navendu-pottekkat/awesome-readme/blob/master/header.png) -->
+
 
 # Dashtabs
-![GitHub last commit](https://img.shields.io/github/last-commit/pgast/dash-tabs)
 
 • QR based order management tool for food businesses.\
 • Users scan generated QR code and are taken to an online menu fetched from a database.\
@@ -15,8 +14,8 @@
   
 To use this project, first clone the repo on your device using the instructions below:
 ```bash
-$ git clone https://github.com/pgast/dash-tabs.git
-$ cd dash-tabs
+$ git clone https://github.com/anjaliswapnar/QR-Based-Restaurant-Management-System.git
+
 $ npm install
 ```
 Since the project is linked to my own firebase database you'll have to set up one for yourself. Create a .env file in the /src directory.
@@ -61,3 +60,4 @@ The app implements and handles:
 [(Back to top)](#dashtabs)    
   
 [MIT](https://choosealicense.com/licenses/mit/)
+
